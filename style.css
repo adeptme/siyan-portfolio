@@ -1,0 +1,250 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    /* border: 1px red solid;  */
+    color: #CCCCCC;
+    background-color: #000000;
+    box-sizing: border-box;
+}
+
+article {
+    margin: 0px;
+    padding: 50px;
+    border-bottom: 2px dashed #c5c5c5;
+}
+
+/* FONTS */
+@font-face {
+    font-family: Consolas;
+    src: url("assets\fonts\Consolas.TTF");
+    font-weight: 400;
+}
+
+h1 {
+    font-size: 61px;
+}
+h2 {
+    font-size: 49px;
+}
+h3 {
+    font-size: 39px;
+}
+h4 {
+    font-size: 31px;
+}
+h5 {
+    font-size: 25px;
+}
+
+/* vt323 utility class */
+.font2-1 { 
+    font-family: VT323;
+    font-size: 20px; }
+
+.font2-2 { 
+    font-family: VT323;
+    font-size: 16px; }
+
+h1, h2, h3, h4, h5, p, svg {
+    font-family: "Consolas";
+    background-color: transparent;
+}
+
+body {
+    text-align: center;
+    
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* navbar */
+header {
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 0;
+    white-space: nowrap;
+    justify-content: center;
+    text-align: center;
+    border: #D9D9D9 5px solid;
+    background-color: #0054E3;
+}
+
+header a{
+    font-family: "VT323";
+    font-size: 39px;
+    padding-top: 14px;
+    padding-bottom: 14px; 
+    background-color: #0054E3;
+}
+
+.header-container {
+    display: flex;
+    margin-left: 45px;
+    margin-right: 45px;
+}
+
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 70px;
+    background-color: #0054E3;
+}
+
+#nav_items{
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    gap: 70px;
+}
+
+
+/* main */
+main {
+    display: flex;
+    flex-direction: column;
+
+    height: auto;
+    align-items: center;
+
+    margin-left: 300px;
+    margin-right: 300px;
+}
+
+/* hero */
+#hero {
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    text-align: end;
+}
+
+.hero-profile_container{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.hero-left {
+    margin: auto auto;
+}
+
+#pfp {
+    width: 600px;
+    border-radius: 100%;
+}
+
+.hero-right {
+    margin-left: auto;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+#greetings {
+    font-size: 49px;
+    font-family: VT323;
+    font-style: normal;
+}
+
+#fname-home {
+    font-size: 97px;
+    font-family: "Consolas";
+}
+
+#course {
+    font-size: 31px;
+    font-family: VT323;
+}
+
+#school {
+    font-size: 25px;
+    font-family: VT323;
+}
+
+.hero-icons {
+    display: flex;
+    justify-content: end;
+    margin-top: 150px;
+    gap: 50px;
+}
+
+.hero-glow:hover {
+    filter: drop-shadow(0 0 10px #ffffff) drop-shadow(0 0 20px #ffffff);
+}
+
+.hero-glow2:hover {
+    filter: drop-shadow(0 0 10px #ffffff) drop-shadow(0 0 0 #c5c5c5) drop-shadow(0 0 20px #ffffff);
+}
+
+/* about me */
+#about_me {
+    width: 100%;
+    padding: 50px 0px;
+    margin: 0px 50px;
+}
+
+#about_me-name {
+    font-size: 97px;
+}
+
+.about_me-pfp_main-container {
+    width: auto;
+}
+
+.about_me-pfp_container {
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 88px;
+}
+
+.about_me-pfp-left {
+    margin: 50px;
+}
+
+#about_me-pfp {
+    width:284px;
+    height:505px;
+}
+
+.about_me-pfp-right {
+    width: 100%;
+    margin-right: 50px;
+    margin-top: auto;
+    margin-bottom: auto;
+
+    text-align: start;
+}
+
+#bio {
+    width: auto;
+    text-align: justify;
+    margin-bottom: 19px;
+}
+
+.interest-container {
+    display: flex;
+    width: auto;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.interest h5{
+    width: 400px;
+    background-color:#ffffff;
+    color: #141414;
+    padding: 2px 20px;
+}
+
+.stacktools-main{
+    display: flex;
+    width: auto;
+    justify-content: center;
+    text-align: center;
+}
+
+/* create scroll to top */
+
