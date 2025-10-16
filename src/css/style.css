@@ -1,7 +1,7 @@
 * {
     margin: 0px;
     padding: 0px;
-    /* border: 1px red solid;  */
+    /* border: 1px red solid; */
     color: #CCCCCC;
     background-color: #000000;
     box-sizing: border-box;
@@ -53,12 +53,12 @@ h1, h2, h3, h4, h5, p, svg {
 body {
     text-align: center;
     
-    margin-left: auto;
-    margin-right: auto;
+    max-width: 1920px;
 }
 
 /* navbar */
 header {
+    width: auto;
     display: flex;
     flex-direction: column;
     position: sticky;
@@ -68,13 +68,12 @@ header {
     text-align: center;
     border: #D9D9D9 5px solid;
     background-color: #0054E3;
+    
 }
 
 header a{
     font-family: "VT323";
     font-size: 39px;
-    padding-top: 14px;
-    padding-bottom: 14px; 
     background-color: #0054E3;
 }
 
@@ -93,24 +92,40 @@ nav {
     background-color: #0054E3;
 }
 
-#nav_items{
-    width: 100%;
+nav a {
+    font-size: 25px;
+}
+
+#nav_items {
+    width: auto;
     display: flex;
     justify-content: end;
     gap: 70px;
 }
 
+#connect-btn{
+    background-color: #ffffff;
+    color: #0054E3;
+    border: 3px #0054E3 solid;
+    padding: 3px 20px;
+}
+
+#connect-btn a{
+    background-color: #ffffff;
+    color: #0054E3;
+}
 
 /* main */
 main {
     display: flex;
     flex-direction: column;
-
-    height: auto;
-    align-items: center;
-
-    margin-left: 300px;
-    margin-right: 300px;
+    align-items: center; 
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-left: 200px;
+    margin-right: 200px;
+    
 }
 
 /* hero */
@@ -125,14 +140,15 @@ main {
     display: flex;
     justify-content: center;
     margin-top: 50px;
+    gap: 20px;
 }
 
 .hero-left {
-    margin: auto auto;
+    margin: auto;
 }
 
 #pfp {
-    width: 600px;
+    width: 400px;
     border-radius: 100%;
 }
 
@@ -163,34 +179,11 @@ main {
     font-family: VT323;
 }
 
-.hero-icons {
-    display: flex;
-    justify-content: end;
-    margin-top: 150px;
-    gap: 50px;
-}
-
-.hero-glow:hover {
-    filter: drop-shadow(0 0 10px #ffffff) drop-shadow(0 0 20px #ffffff);
-}
-
-.hero-glow2:hover {
-    filter: drop-shadow(0 0 10px #ffffff) drop-shadow(0 0 0 #c5c5c5) drop-shadow(0 0 20px #ffffff);
-}
-
 /* about me */
 #about_me {
     width: 100%;
     padding: 50px 0px;
     margin: 0px 50px;
-}
-
-#about_me-name {
-    font-size: 97px;
-}
-
-.about_me-pfp_main-container {
-    width: auto;
 }
 
 .about_me-pfp_container {
@@ -201,12 +194,15 @@ main {
 }
 
 .about_me-pfp-left {
-    margin: 50px;
+    padding-left: 50px;
+    padding-top: 50px;
+    padding-bottom: 20px;
 }
 
 #about_me-pfp {
     width:284px;
     height:505px;
+    object-fit: cover;
 }
 
 .about_me-pfp-right {
@@ -214,14 +210,23 @@ main {
     margin-right: 50px;
     margin-top: auto;
     margin-bottom: auto;
-
+    justify-content: start;
     text-align: start;
 }
 
-#bio {
+#about_me-name {
+    font-size: 80px;
+}
+
+#about_me-course {
+    margin-bottom: 40px;
+}
+
+#about_me-bio {
     width: auto;
+    font-size: 16px;
     text-align: justify;
-    margin-bottom: 19px;
+    margin-bottom: 20px;
 }
 
 .interest-container {
@@ -229,22 +234,116 @@ main {
     width: auto;
     justify-content: center;
     text-align: center;
+    padding-bottom: 10px;
     gap: 10px;
 }
 
-.interest h5{
+.interest {
     width: 400px;
     background-color:#ffffff;
     color: #141414;
-    padding: 2px 20px;
+    padding: 4px 20px;
+    margin-bottom: 5px;
+    border: 1px solid #0054E3;
 }
 
-.stacktools-main{
+.interest h5 {
+    background-color:#ffffff;
+    color: #141414;
+    border: 1px solid #0054E3;
+}
+
+.stacktools-main {
     display: flex;
     width: auto;
     justify-content: center;
     text-align: center;
 }
 
+.techstack {
+    margin-bottom: 10px;
+}
+
+.projects {
+    width: auto;
+    padding: 50px 0px;
+    margin: 0px 50px;
+}
+#project-header {
+    font-size: 80px;
+    padding-left: 50px;
+    padding-bottom: 50px;
+    padding-right: 50px;
+}
+.project-card {
+    width: 949px;
+    height: 144px;
+    display: flex;
+    justify-content: start;
+    gap: 15px;
+}
+
+.card-title {
+    display: flex;
+    align-items: end;
+    flex-wrap: wrap;
+}
+
+.title-left{
+    white-space: nowrap;
+}
+
+.title-right {
+    width: 100;
+    margin-left: 30px;
+    justify-items: start;
+}
+
+.project-cardpic {
+    width: 208px;
+    height: 144px;
+}
+
+.card-desc{
+    width: auto;
+    text-align: justify;
+}
+
+#connect-header {
+    font-size: 80px;
+    padding-left: 50px;
+    padding-bottom: 50px;
+    padding-right: 50px;
+}
+
+.blue-fill {
+    width: 200px;
+    height: 200px;
+    background-color: #0054E3;
+}
+
+.connect-icons{
+    display: flex;
+    gap: 50px;
+}
+
+.blue-empty {
+    width: 200px;
+    height: 200px;
+    background-color: transparent;
+    border: 4px solid #0054E3;
+}
+
+.glow:hover {
+    filter: drop-shadow(0 0 10px #ffffff) drop-shadow(0 0 20px #ffffff);
+}
+
+.glow2:hover {
+    filter: drop-shadow(0 0 10px #ffffff) drop-shadow(0 0 0 #c5c5c5) drop-shadow(0 0 20px #ffffff);
+}
+
+footer {
+    margin: 30px;
+}
 /* create scroll to top */
 
