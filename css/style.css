@@ -91,6 +91,9 @@ nav {
     gap: 70px;
     background-color: #0054E3;
 }
+nav li{
+    list-style: none;
+}
 
 nav a {
     font-size: 25px;
@@ -115,6 +118,13 @@ nav a {
     color: #0054E3;
 }
 
+#open-sidebar-button{
+    display: none;
+}
+
+#close-sidebar-button{
+    display: none;
+}
 /* main */
 main {
     display: flex;
@@ -402,6 +412,14 @@ footer {
         margin-right: 20px;
     }
 
+    #open-sidebar-button{
+        display: show;
+    }
+
+    #close-sidebar-button{
+        display: show;
+    }
+
     .hero-profile_container {
         flex-direction: column;
         text-align: center;
@@ -472,7 +490,7 @@ footer {
     }
 
     .project-cardpic {
-
+        width: 100%;
         height: auto;
     }
 
